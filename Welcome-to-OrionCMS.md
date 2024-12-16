@@ -7,7 +7,7 @@ OrionCMS is an **open-source content management system** designed for developers
 OrionCMS is a **modern, headless CMS** built on a robust stack of technologies:  
 
 - **Backend**:[NestJS](https://nestjs.com/) with a REST API.  
-- **Database**: Powered by [[Prisma.io](https://www.prisma.io/)](https://www.prisma.io) for seamless database connections. Currently, **PostgreSQL** is supported as the default database.  
+- **Database**: Powered by [Prisma.io](https://www.prisma.io/) for seamless database connections. Currently, **PostgreSQL** is supported as the default database.  
 - **Frontend**: [Next.js](https://nextjs.org/) using ReduxUI for state management.  
 - **Blog Editor**: [Editor.js](https://editorjs.io/) for seamless and intuitive content creation.  
 - **Page Builder**: [GrapesJS](https://grapesjs.com/) for visual website design and customization.  
