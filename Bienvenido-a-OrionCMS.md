@@ -6,11 +6,12 @@ OrionCMS es un **sistema de gestión de contenidos (CMS) de código abierto** di
 ### **¿Qué es OrionCMS?**  
 OrionCMS es un **CMS moderno y headless**, construido sobre un stack tecnológico robusto:  
 
-- **Backend**: [[NestJS](https://nestjs.com/)](https://nestjs.com) con una API REST.  
-- **Base de Datos**: Gestionada a través de [[Prisma.io](https://www.prisma.io/)](https://www.prisma.io) para una conexión fluida y flexible. Actualmente, **PostgreSQL** es la base de datos predeterminada.  
-- **Frontend**: [[Next.js](https://nextjs.org/)](https://nextjs.org) usando ReduxUI para la gestión del estado.  
-- **Editor de Blogs**: [[Editor.js](https://editorjs.io/)](https://editorjs.io) para una creación de contenido fluida e intuitiva.  
-- **Constructor de Páginas**: [[GrapesJS](https://grapesjs.com/)](https://grapesjs.com) para diseño visual y personalización de sitios web.  
+- **Backend**: [NestJS](https://nestjs.com/) con una API REST.  
+- **Base de Datos**: Gestionada a través de [Prisma.io](https://www.prisma.io/) para una conexión fluida y flexible. Actualmente, **PostgreSQL** es la base de datos predeterminada.  
+- **Frontend**: [Next.js](https://nextjs.org/) usando ReduxUI para la gestión del estado.  
+- **Editor de Blogs**: [Editor.js](https://editorjs.io/) para una creación de contenido fluida e intuitiva.  
+- **Constructor de Páginas**: [GrapesJS](https://grapesjs.com/) para diseño visual y personalización de sitios web.
+- **Figma**: https://www.figma.com/design/PTj7tKsISxTdDzLtjKxYc7/Orion-CMS?node-id=261-291&t=EIPceFgOs97X0dfV-1
 
 Con **Turborepo** gestionando su estructura monorepo, OrionCMS garantiza un desarrollo eficiente y escalable mientras que **Prisma.io** ofrece flexibilidad para manejar bases de datos actuales y futuras.
 
