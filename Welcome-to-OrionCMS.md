@@ -10,7 +10,8 @@ OrionCMS is a **modern, headless CMS** built on a robust stack of technologies:
 - **Database**: Powered by [Prisma.io](https://www.prisma.io/) for seamless database connections. Currently, **PostgreSQL** is supported as the default database.  
 - **Frontend**: [Next.js](https://nextjs.org/) using ReduxUI for state management.  
 - **Blog Editor**: [Editor.js](https://editorjs.io/) for seamless and intuitive content creation.  
-- **Page Builder**: [GrapesJS](https://grapesjs.com/) for visual website design and customization.  
+- **Page Builder**: [GrapesJS](https://grapesjs.com/) for visual website design and customization.
+- **Figma**: https://www.figma.com/design/PTj7tKsISxTdDzLtjKxYc7/Orion-CMS?node-id=261-291&t=EIPceFgOs97X0dfV-1
 
 With **Turborepo** powering its monorepo structure, OrionCMS ensures efficient and scalable development while **Prisma.io** provides flexibility for future database options.
 
